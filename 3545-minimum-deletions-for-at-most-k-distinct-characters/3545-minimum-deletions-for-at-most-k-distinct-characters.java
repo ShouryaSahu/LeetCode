@@ -4,7 +4,7 @@ class Solution {
         for(char ch : s.toCharArray()){
             map.put(ch, map.getOrDefault(ch, 0) + 1);
         }
-        if(map.size() <= k) return 0;
+        // if(map.size() <= k) return 0;
 
         List<Integer> freq = new ArrayList<>(map.values());
 
